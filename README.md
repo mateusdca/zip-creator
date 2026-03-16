@@ -10,7 +10,6 @@ The interface is built using **FreeSimpleGUI**, providing an easy way to choose 
 * Choose a destination folder
 * Create a ZIP archive automatically
 * Simple graphical interface
-* Error validation for missing inputs
 
 ## Technologies
 
